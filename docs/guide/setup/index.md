@@ -11,6 +11,8 @@ Install Montessori on the computer that has your videos. Use the web app on any 
 
 ## Install or open the web app
 
+If an installer is unavailable, look under **Artifacts** in a [successful desktop build](https://github.com/JPLuker/Montessori/actions/workflows/ci.yml?query=branch%3Amain+is%3Asuccess). Sign in to GitHub first.
+
 <div id="on-a-windows-or-mac-computer"></div>
 <div class="paths method-picker">
 <a href="#setup-windows" data-method="setup-windows"><img class="platform-mark" src="../assets/platforms/windows.svg" width="28" height="28" alt="" decoding="async"><strong>Windows</strong><small>Set up the PC that has your videos.</small></a>
@@ -29,8 +31,8 @@ Install Montessori on the computer that has your videos. Use the web app on any 
 
 <section class="method-guide" id="setup-windows" aria-labelledby="setup-windows-title">
 <h2 id="setup-windows-title">Set up on Windows</h2>
-<p><a class="download" href="https://github.com/JPLuker/Montessori/actions/runs/49867200592/artifacts/17032066877" data-package="Montessori-Windows" data-platform="Windows">Download for Windows</a></p>
-<p class="download-note">For 64-bit Intel and AMD PCs. Sign in to GitHub to download.</p>
+<p><a class="download" href="https://github.com/JPLuker/Montessori/actions/runs/49963643520/artifacts/17075243680" data-package="Montessori-Windows" data-platform="Windows">Download for Windows</a></p>
+<p class="download-note">For 64-bit Intel and AMD PCs. You’ll need to sign in to GitHub to download.</p>
 <ol>
 <li>Open <strong>Downloads</strong>. Right-click the ZIP you saved and choose <strong>Extract All</strong>. If it contains another ZIP, extract the one ending in <strong>windows-amd64.zip</strong>.</li>
 <li>From the extracted folder, open <strong>Montessori.exe</strong>. Montessori opens in your browser. If Windows asks about network access, allow <strong>Private networks</strong> only if you want to connect other screens at home.</li>
@@ -42,8 +44,8 @@ Install Montessori on the computer that has your videos. Use the web app on any 
 <section class="method-guide" id="setup-mac" aria-labelledby="setup-mac-title">
 <h2 id="setup-mac-title">Set up on Mac</h2>
 <p>Open the <strong>Apple menu → About This Mac</strong>. If it says <strong>Chip</strong> with a name like M1 or M4, pick Apple chip. If it says <strong>Processor</strong> with an Intel name, pick Intel.</p>
-<div class="download-row"><a class="download" href="https://github.com/JPLuker/Montessori/actions/runs/49867200592/artifacts/17032066877" data-package="Montessori-Mac-Apple" data-platform="Apple chip">Download for Mac (Apple chip)</a><a class="download" href="https://github.com/JPLuker/Montessori/actions/runs/49867200592/artifacts/17032066877" data-package="Montessori-Mac-Intel" data-platform="Intel Mac">Download for Mac (Intel)</a></div>
-<p class="download-note">Sign in to GitHub to download.</p>
+<div class="download-row"><a class="download" href="https://github.com/JPLuker/Montessori/actions/runs/49963643520/artifacts/17074863187" data-package="Montessori-Mac-Apple" data-platform="Apple chip">Download for Mac (Apple chip)</a><a class="download" href="https://github.com/JPLuker/Montessori/actions/runs/49963643520/artifacts/17074833266" data-package="Montessori-Mac-Intel" data-platform="Intel Mac">Download for Mac (Intel)</a></div>
+<p class="download-note">You’ll need to sign in to GitHub to download.</p>
 <ol>
 <li>Open <strong>Downloads</strong> and double-click the ZIP you saved. If it contains another ZIP, open the one ending in <strong>mac-arm64.zip</strong> for an Apple chip or <strong>mac-amd64.zip</strong> for Intel.</li>
 <li>From the extracted folder, open <strong>Montessori</strong>. Montessori opens in your browser. If your Mac asks for local network access, allow it only if you want to connect other screens at home.</li>
@@ -54,8 +56,8 @@ Install Montessori on the computer that has your videos. Use the web app on any 
 
 <section class="method-guide" id="setup-linux" aria-labelledby="setup-linux-title">
 <h2 id="setup-linux-title">Set up on a Linux desktop</h2>
-<p><a class="download" href="https://github.com/JPLuker/Montessori/actions" data-package="Montessori-Linux-deb" data-platform="Linux">Download for Linux (.deb)</a></p>
-<p class="download-note">For Ubuntu, elementary OS, Mint, Pop!_OS and Debian. Sign in to GitHub to download. The ZIP holds two files: <strong>amd64</strong> for most PCs and <strong>arm64</strong> for ARM computers.</p>
+<p><a class="download" href="https://github.com/JPLuker/Montessori/actions/runs/49963643520/artifacts/17074488638" data-package="Montessori-Linux-deb" data-platform="Linux">Download for Linux (.deb)</a></p>
+<p class="download-note">For Ubuntu, elementary OS, Mint, Pop!_OS and Debian. You’ll need to sign in to GitHub to download. The ZIP holds two files: <strong>amd64</strong> for most PCs and <strong>arm64</strong> for ARM computers.</p>
 <ol>
 <li>Unzip the download. Open a terminal in that folder and run <code>sudo apt install ./montessori_*_amd64.deb</code> (or the arm64 file on an ARM computer). Your software center can also open the file.</li>
 <li>Open <strong>Montessori</strong> from your app menu. It starts in the background and opens setup in your browser. It starts again by itself when you log in.</li>
